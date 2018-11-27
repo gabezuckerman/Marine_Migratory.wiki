@@ -1,3 +1,4 @@
+= The MOViT User Guide
 :toc:
 
 == Introduction
@@ -5,6 +6,7 @@
 === What is MOViT for?
 
 === Who made MOViT?
+MOViT was produced by Gabe Zuckerman, Erin Westeen, and Ben Goldstein during graduate coursework at https://ourenvironment.berkeley.edu/[UC Berkeley]. The project was supervised by Dr. Claire Kremen, Dr. Stacy Baez, and 
 
 == Accessing the MOViT UI
 The MOViT tool's user interface (UI) can be https://movit.shinyapps.io/movit[accessed online] from anywhere in the world. The online
@@ -13,10 +15,13 @@ The MOViT tool's user interface (UI) can be https://movit.shinyapps.io/movit[acc
 The first choice to make when using MOViT is: what data source do you want to use? There are four options.
 
 === 1. The Ocean Biogeographic Information System (OBIS)
+MOViT connects to the OBIS API, meaning the tool is able to download up-to-date OBIS data while you wait. Choose the "OBIS" button in the menu, select your target species from the Species dropdown menu, and hit `Load`. OBIS data are observational and aggregated from a huge variety of collection regimes. There's a ton of data here, but be careful: OBIS data are biased based on the collection methodology, and may not be representative of the extent of a given species.
 
-=== 2. The Animal Telemetry Network
-=== 3. Visualizing your own data
+=== 2. The Animal Telemetry Network (ATN)
+MOViT hosts ATN tracking data. ATN data contain time series of locations for tagged animals, which opens the door for special movement analysis that can tell you not only where a species can be found but how much each individual moves around. To use this data source, select the "ATN" button, choose a species from the drop down menu, and hit `Load`. 
 
+=== 3. OBIS and ATN together
+OBIS and ATN data can be visualized together. To do this, choose the "ATN and OBIS" button, select a species from the drop-down menu, and hit Load. If using this method, there will be only one Map Type, which will plot OBIS data as a heatmap behind ATN trajectories.
 
 === 4. Visualizing your own data
 MOViT can visualize tracking or observational data that you provide. This can be useful for analyzing proprietary datasets or for incorporating multiple sources that MOViT doesn't directly handle. Input data files must meet the following two criteria: (1) they must be `.csv` files, and (2) they must include data columns with the following names (and purposes): species (name of the species), decimalLongitude and decimalLatitude (decimal lat/long of the observation in space). To load a file, choose the "Load in .csv file" option in the menu, click Browse or drag-and-drop to specify the input file, and then hit the `Load` button.
@@ -28,6 +33,7 @@ MOViT can visualize tracking or observational data that you provide. This can be
 * After producing each map, 
 
 == Contact the MOViT Team
-The MOViT team can be reached via mailto:movit.team@gmail.com[email, role='ext-link'].
+The MOViT team can be reached via mailto:movit.team@gmail.com[email].
+For more information, see the https://github.com/gabezuckerman/Marine_Migratory/wiki/Documentation[Documentation].
 
 == Citations
