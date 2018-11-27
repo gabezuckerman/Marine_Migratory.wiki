@@ -3,8 +3,8 @@ MOViT is a tool for accessing and visualizing open access tracking and observati
 
 ### How to use this guide
 This guide explains the MOViT app in two parts. 
-1. The https://github.com/gabezuckerman/Marine_Migratory/wiki/User-Guide[User Guide] details the functionality of the app's user interface (UI). The User Guide is the best place for those who want to use the tool and understand the techniques with which visualizations are produced.
-2. The https://github.com/gabezuckerman/Marine_Migratory/wiki/Documentation[Documentation] explains the "back-end" of MOViT, including descriptions of the code, source data, and functions created to process the data. The Documentation is for users who want to modify the code, learn more about 
+1. The [User Guide](https://github.com/gabezuckerman/Marine_Migratory/wiki/User-Guide) details the functionality of the app's user interface (UI). The User Guide is the best place for those who want to use the tool and understand the techniques with which visualizations are produced.
+2. The [Documentation](https://github.com/gabezuckerman/Marine_Migratory/wiki/Documentation) explains the "back-end" of MOViT, including descriptions of the code, source data, and functions created to process the data. The Documentation is for users who want to modify the code, learn more about 
 
 ### Other resources
 MOViT documentation can be retrieved in pdf form here. A written report prepared alongside the release of MOViT can be accessed here.
