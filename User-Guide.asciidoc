@@ -26,14 +26,24 @@ OBIS and ATN data can be visualized together. To do this, choose the "ATN and OB
 === 4. Visualizing your own data
 MOViT can visualize tracking or observational data that you provide. This can be useful for analyzing proprietary datasets or for incorporating multiple sources that MOViT doesn't directly handle. Input data files must meet the following two criteria: (1) they must be `.csv` files, and (2) they must include data columns with the following names (and purposes): species (name of the species), decimalLongitude and decimalLatitude (decimal lat/long of the observation in space). To load a file, choose the "Load in .csv file" option in the menu, click Browse or drag-and-drop to specify the input file, and then hit the `Load` button.
 
-== Selecting a species
 == Mapping and map types
+MOViT provides a few different types of produced maps depending on the type of data loaded. If occurrence data were loaded (OBIS or user-specified), the data can be displayed as points, which give the user an image of the continuous data spread, or as a heatmap, which shows the density of observations in discretized space. Tracking data (ATN) can be visualized in these two ways, and in addition can be visualized as trajectories--lines connecting their points in time--or as polygon confidence intervals as calculated by a kernel density estimator (see below).
+
+At present, user-specified data are treated as occurrence data. A later version of the program will allow for the visualization of user-specified tracking data.
+
 === Trajectories vs. kernel density estimation
+@Erin will write this section please
+
 == Tips for improving performance
-* After producing each map, 
+* We recommend not plotting more than three species at a time. There is no strict limit but as data grow larger the danger of a crash increases.
+* In terms of plotting efficiency: heat maps > point maps > trajectories > kernel density.
+* After producing each map, hit the "Clear Data and Map" button to reset the application.
 
 == Contact the MOViT Team
 The MOViT team can be reached via mailto:movit.team@gmail.com[email].
 For more information, see the https://github.com/gabezuckerman/Marine_Migratory/wiki/Documentation[Documentation].
 
 == Citations
+OBIS
+ATN
+anything we need for kernel stuff
