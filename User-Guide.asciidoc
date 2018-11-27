@@ -1,0 +1,33 @@
+:toc:
+
+== Introduction
+
+=== What is MOViT for?
+
+=== Who made MOViT?
+
+== Accessing the MOViT UI
+The MOViT tool's user interface (UI) can be https://movit.shinyapps.io/movit[accessed online] from anywhere in the world. The online
+
+== Loading data
+The first choice to make when using MOViT is: what data source do you want to use? There are four options.
+
+=== 1. The Ocean Biogeographic Information System (OBIS)
+
+=== 2. The Animal Telemetry Network
+=== 3. Visualizing your own data
+
+
+=== 4. Visualizing your own data
+MOViT can visualize tracking or observational data that you provide. This can be useful for analyzing proprietary datasets or for incorporating multiple sources that MOViT doesn't directly handle. Input data files must meet the following two criteria: (1) they must be `.csv` files, and (2) they must include data columns with the following names (and purposes): species (name of the species), decimalLongitude and decimalLatitude (decimal lat/long of the observation in space). To load a file, choose the "Load in .csv file" option in the menu, click Browse or drag-and-drop to specify the input file, and then hit the `Load` button.
+
+== Selecting a species
+== Mapping and map types
+=== Trajectories vs. kernel density estimation
+== Tips for improving performance
+* After producing each map, 
+
+== Contact the MOViT Team
+The MOViT team can be reached via mailto:movit.team@gmail.com[email, role='ext-link'].
+
+== Citations
