@@ -1,4 +1,4 @@
-### Welcome to MOViT
+### Welcome to MOViT, the Migratory Ocean Visualization Tool
 MOViT is a tool for accessing and visualizing open access tracking and observational data in the Pacific. This tool was created in 2018 by Ben Goldstein, Erin Westeen, and Gabe Zuckerman, in collaboration with the Pew Oceans Commission.
 
 ### How to use this guide
