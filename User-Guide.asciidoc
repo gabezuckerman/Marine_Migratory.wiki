@@ -44,6 +44,5 @@ The MOViT team can be reached via mailto:movit.team@gmail.com[email].
 For more information, see the https://github.com/gabezuckerman/Marine_Migratory/wiki/Documentation[Documentation].
 
 == Citations
-OBIS
-ATN
-anything we need for kernel stuff
+* OBIS (2018) Ocean Biogeographic Information System. Intergovernmental Oceanographic Commission of UNESCO. www.iobis.org.
+* ATN (2018) Animal Telemetry Network. US Department of Commerce, National Oceanic and Atmospheric Administration. https://catalog.data.gov/dataset/global-tagging-of-pelagic-predators-gtopp-animal-tracking-data.
