@@ -6,7 +6,7 @@
 === What is MOViT for?
 
 === Who made MOViT?
-MOViT was produced by Gabe Zuckerman, Erin Westeen, and Ben Goldstein during graduate coursework at https://ourenvironment.berkeley.edu/[UC Berkeley]. The project was supervised by Dr. Claire Kremen, Dr. Stacy Baez, and 
+MOViT was produced by Gabe Zuckerman, Erin Westeen, and Ben Goldstein during graduate coursework at https://ourenvironment.berkeley.edu/[UC Berkeley]. The project was supervised by Dr. Claire Kremen, Dr. Stacy Baez, and Dr. Emily Owen.
 
 == Accessing the MOViT UI
 The MOViT tool's user interface (UI) can be https://movit.shinyapps.io/movit[accessed online] from anywhere in the world. The online
