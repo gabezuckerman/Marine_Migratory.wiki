@@ -2,7 +2,6 @@
 :toc:
 
 ## Code structure
-The MOViT application was constructed using the https://shiny.rstudio.com/[R Shiny] development tool.
 
 The main MOViT folder is called `movit/`. This folder contains the following.
 
@@ -16,12 +15,48 @@ Scripts:
 Folders:
 
 * `Data/` contains preprocessed data files used for use in the R code.
-* `rsconnect/`
-* `www/`
+* `rsconnect/` contains ???
+* `www/` contains (the logo? images?)
 
-## R Shiny
+## R Shiny and Leaflet
+
+The MOViT application was constructed using the https://shiny.rstudio.com/[R Shiny] development tool. Shiny allows for the creation of flexible and interactive graphics and plots via a user interface. Following R Shiny style, our user interface is produced by the script `ui.R` and run by the script `server.R`.
 
 ## Functions
+Auxiliary functions are stored in the file `movit-functions.R`. A description of each function follows.
+
+### `getOBISnames()`
+* Purpose: retrieves a list of OBIS species names and scientific names for the user to select.
+* Arguments: none.
+* Details: this function reads a preprocessed file, `Data/obis_spec_cts_named.csv`, and returns the column `species`.
+* Called by: `server.R` during the initialization of the species drop-down.
+
+### `getATNnames()`
+
+### `loadATN(list_of_species)`
+
+### `loadOBIS(list_of_species)`
+
+### `pacificMapPoints(mytable, m = NULL, pass = F)`
+
+### `pacificMapHeatmap(mytable, m = NULL, pass = F)`
+
+### `pacificMapLines(mytable, m = NULL, pass = F)`
+
+### `plot.mcp(atn, numInds, conf)`
+
+### `pacificProcessing(mytable)`
+
+### `inPacific(long, lat)`
+
+### `shift(longitude)`
+
+### `add_grid_to_points(obs_data, degree)`
+
+### `add_latlong_to_grid(gridsummary, degree)`
+
+
+
 
 ## Input data
 
