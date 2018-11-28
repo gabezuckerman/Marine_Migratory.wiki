@@ -28,20 +28,63 @@ Auxiliary functions are stored in the file `movit-functions.R`. A description of
 ### `getOBISnames()`
 * Purpose: retrieves a list of OBIS species names and scientific names for the user to select.
 * Arguments: none.
+* Returns: a vector of the common and scientific names of OBIS species present in the Pacific region.
 * Details: this function reads a preprocessed file, `Data/obis_spec_cts_named.csv`, and returns the column `species`.
-* Called by: `server.R` during the initialization of the species drop-down.
+* Called by: `server.R` during the initialization of the species drop-down if OBIS was selected.
 
 ### `getATNnames()`
+* Purpose: retrieves a list of ATN species names and scientific names for the user to select.
+* Arguments: none.
+* Returns: a vector of all common names in the ATN dataset.
+* Details: this function reads a preprocessed file, `Data/atnPacificOnlySpecCounts.csv`, and returns the column `species`.
+* Called by: `server.R` during the initialization of the species drop-down if ATN or ATN and OBIS was selected.
 
 ### `loadATN(list_of_species)`
+* Purpose: Loads in ATN data corresponding to the specified species.
+* Arguments: 
+** `list_of_species` is a vector of one or more string common names of species.
+* Returns: a dataframe of ATN data corresponding to the specified species.
+* Details: reads the file `Data/atnPacific_withUTMs.csv`. Converts decimalLongitude to the 0-360 scale rather than -180-180. Selects only those rows whose value in the column `species` matches a value in the `list_of_species` argument using the tidyverse function `filter()`.
+* Called by: `server.R` when the "Load" button is pressed and "ATN" or "ATN and OBIS" have been selected.
 
 ### `loadOBIS(list_of_species)`
+* Purpose: Loads in OBIS data corresponding to the specified species.
+* Arguments: 
+** `list_of_species` is a vector of one or more string scientific or common names of species.
+* Details: this function uses the `robis` package to access the OBIS API. Using the function `occurrence`, data are retrieved for each target species in `list_of_species`. Converts decimalLongitude to the 0-360 scale rather than -180-180 using the MOViT function `shift()`.
+* Returns: a dataframe of OBIS data corresponding to the specified species.
+* Called by: `server.R` when the "Load" button is pressed and "OBIS" or "ATN and OBIS" have been selected.
 
 ### `pacificMapPoints(mytable, m = NULL, pass = F)`
+* Purpose: Creates a map showing the points in space of each observation in `mytable`.
+* Arguments: 
+** `mytable` is a data frame containing records of species observations specified by a decimal lat-long.
+** `m` is a leaflet object. If not `NULL`, the function layers the produced point map on top of `m`.
+** `pass` tells the function whether this is the final map or if this map will be given more layers.
+* Returns: a leaflet object with points corresponding to the data in `mytable`.
+* Details: First, relevant columns are forced to numeric. If `m` is `NULL`, a new leaflet object is initialized. Points are added using the leaflet function `addCircleMarkers`. If `pass` is `F`, view frame is set and final layers are added.
+* Called by: `server.R` when the "Map it!" button is pressed and the "Points" map type was selected.
 
 ### `pacificMapHeatmap(mytable, m = NULL, pass = F)`
+* Purpose: Creates heat map of point density of the observations in `mytable`.
+* Arguments: 
+** `mytable` is a data frame containing records of species observations specified by a decimal lat-long.
+** `m` is a leaflet object. If not `NULL`, the function layers the produced point map on top of `m`.
+** `pass` tells the function whether this is the final map or if this map will be given more layers.
+* Returns: a leaflet object with a heat map layer corresponding to the data in `mytable`.
+* Details: Data are assigned to grid IDs based on their location. These data are then aggregated by grid ID. Each grid cell is colored according to its density on a log scale and added to the leaflet object. The grid is created manually using the leaflet function `addRectangles()`.
+* Called by: `server.R` when the "Map it!" button is pressed and the "Heat map" map type was selected.
 
-### `pacificMapLines(mytable, m = NULL, pass = F)`
+### `pacificMapLines(mytable, numInds = 5, cb = "species", m = NULL)`
+* Purpose: Creates a map showing the points in space of each observation in `mytable`.
+* Arguments: 
+** `mytable` is a data frame containing records of species observations specified by a decimal lat-long.
+** `numInds` specifies how many individuals will be plotted (max 12)
+** `cb` refers to "color by". Can be "species" or "individual".
+** `m` is a leaflet object. If not `NULL`, the function layers the produced point map on top of `m`.
+* Returns: a leaflet object with lines corresponding to the individuals' trajectories in `mytable`.
+* Details: First, relevant columns are forced to numeric. Using the ATN data column `serialNumber` data are separated into data frames based on what individual animal they correspond to. Lines are added using the leaflet function `addPolylines()`. If `cb == "species"`, colors are assigned based on the species of each individual. If `cb == "individual"`, colors are given based on color ramps built for each species with `RColorBrewer`, so that species 1 is a ramp of greens, species 2 is a ramp of purples, etc.
+* Called by: `server.R` when the "Map it!" button is pressed and the "Trajectories" map type was selected.
 
 ### `plot.mcp(atn, numInds, conf)`
 
