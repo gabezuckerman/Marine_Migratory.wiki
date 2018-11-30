@@ -6,10 +6,10 @@
 === What is MOViT for?
 
 === Who made MOViT?
-MOViT was produced by Gabe Zuckerman, Erin Westeen, and Ben Goldstein during graduate coursework at https://ourenvironment.berkeley.edu/[UC Berkeley]. The project was supervised by Dr. Claire Kremen, Dr. Stacy Baez, and Dr. Emily Owen.
+MOViT was produced by Gabe Zuckerman, Erin Westeen, and Ben Goldstein during graduate coursework at https://ourenvironment.berkeley.edu/[UC Berkeley]. The project was supervised by Dr. Claire Kremen, Dr. Stacy Baez, and Emily Owen.
 
-== Accessing the MOViT UI
-The MOViT tool's user interface (UI) can be https://movit.shinyapps.io/movit[accessed online] from anywhere in the world. The online tool is fully functional. When no internet is available, MOViT can be run locally. After downloading the code, open the file movit/ui.R in RStudio, and press the `Run` button that appears in the top right corner of the window. Because MOViT uses the OBIS API to retrieve data in real time, OBIS data will be unavailable if the program is run offline.
+== Accessing the MOViT UI 
+MOViT's user interface (UI) can be https://movit.shinyapps.io/movit[accessed online] from anywhere in the world. The online tool is fully functional. When no internet is available, MOViT can be run locally. After downloading the code, open the file movit/ui.R in RStudio, and press the `Run` button that appears in the top right corner of the window. Because MOViT uses the OBIS API to retrieve data in real time, OBIS data will be unavailable if the program is run offline.
 
 == Loading data
 The first choice to make when using MOViT is: what data source do you want to use? There are four options.
