@@ -38,6 +38,7 @@ At present, user-specified data are treated as occurrence data. A later version 
 * We recommend not plotting more than three species at a time. There is no strict limit but as data grow larger the danger of a crash increases.
 * In terms of plotting efficiency: heat maps > point maps > trajectories > kernel density.
 * After producing each map, hit the "Clear Data and Map" button to reset the application.
+* Due to the way we host data, ATN datasets are quicker to load than those from OBIS; however, once loaded, efficiency is limited by number of points, not data source.
 
 == Contact the MOViT Team
 The MOViT team can be reached via mailto:movit.team@gmail.com[email].
