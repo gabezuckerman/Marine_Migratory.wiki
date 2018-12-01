@@ -4,6 +4,7 @@
 == Introduction
 
 === What is MOViT for?
+MOViT aims to help marine conservation by providing an intuitive, free, and all-in-one platform for viewing and analyzing open access occurrence and telemetry data for pacific migratory animals. The MOViT tool is meant to provide a suite of maps for identifying areas of high density in one or a host of species, give a sense of the ranges of specific tagged individuals, and in general showcase the volume and quality of open access data.
 
 === Who made MOViT?
 MOViT was produced by Gabe Zuckerman, Erin Westeen, and Ben Goldstein during graduate coursework at https://ourenvironment.berkeley.edu/[UC Berkeley]. The project was supervised by Dr. Claire Kremen, Dr. Stacy Baez, and Emily Owen.
