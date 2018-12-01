@@ -87,19 +87,58 @@ Auxiliary functions are stored in the file `movit-functions.R`. A description of
 * Called by: `server.R` when the "Map it!" button is pressed and the "Trajectories" map type was selected.
 
 ### `plot.mcp(atn, numInds, conf)`
+* Purpose: Creates a map showing confidence intervals for animal tracking data.
+* Arguments: 
+** `atn` contains the input telemetry data
+** `numInds` specifies how many individuals will be plotted (max 12)
+** `conf` is the confidence interval provided for the kernel density plot. Specify as an integer, not a decimal: 95% is `95`, not `0.95`.
+* Returns: a leaflet object with polygons indicating the 95% confidence interval of areas the animal may have occupied.
+* Details: individual serial numbers are extracted, and the `numInds` individuals with the most data are identified. For each of these individuals, data are separated by UTM zone. Using the `rgdal` and `abehabitatHR` packages, minimum convex polygons are produced for each UTMs. These polygons are reformatted and passed to a leaflet output, which is returned.
+* Called by: `server.R` when the "Map it!" button is pressed and the "Kernel density" map type was selected.
 
 ### `pacificProcessing(mytable)`
+* Purpose: Conducts processing on generic data to trim to the Pacific.
+* Arguments: 
+** `mytable` is a data frame of occurrences with decimalLatitude and decimalLongitude columns.
+* Returns: a processed data frame containing only 
+* Details: This function performs two small operations on point data to suit MOViT's needs. First, data are shifted using the `shift` function so that data can span the dateline. Then, the function `inPacific` is called to extract only points in the pacific.
+* Called by: `server.R` whenever a dataset is loaded.
+
 
 ### `inPacific(long, lat)`
+* Purpose: Checks if a given set of decimal longitude and latitude coordinates are in the pacific.
+* Arguments: 
+** `long` is a single decimal longitude value.
+** `lat` is a single decimal latitude value.
+* Returns: a boolean (`TRUE` or `FALSE`) indicating if the points are in the Pacific region.
+* Details: This function checks if a given set of coordinates are in the boundaries defined manually.
+* Called by: `pacificProcessing`.
 
 ### `shift(longitude)`
+* Purpose: Ensures longitude data are on a 0-360 scale instead of a -180-180 scale.
+* Arguments: 
+** `longitude` is a single decimal longitude value.
+* Returns: a longitude value, either the same or altered if necessary.
+* Details: If the given `longitude` is `< 0`, the function returns `longitude + 360`. Otherwise, the value is okay.
+* Called by: `pacificProcessing`.
 
 ### `add_grid_to_points(obs_data, degree)`
+* Purpose: Helper function for `pacificMapHeatmap` gridding.
+* Arguments: 
+** `obs_data` is a data frame containing the observations.
+** `degree` specifies the dimensions of a cell in the heatmap in decimal degrees.
+* Returns: a data frame with a new column indicating which cell each observation belongs to.
+* Details: Creating a heat map requires discretized space. This function takes continuous observations and assigns them a block identity based on which cell (as defined by the degree with) they are in.
+* Called by: `pacificProcessing`.
 
 ### `add_latlong_to_grid(gridsummary, degree)`
-
-
-
+* Purpose: Helper function for `pacificMapHeatmap` gridding.
+* Arguments: 
+** `gridsummary` is a data frame containing gridded cell IDs and their counts.
+** `degree` specifies the dimensions of a cell in the heatmap in decimal degrees.
+* Returns: a data frame with the decimalLatitude and decimalLongitude coordinates of the grid cells.
+* Details: This function assigns latitude and longitude values to discretized cells so they can be visualized.
+* Called by: `pacificProcessing`.
 
 ## Input data
 
