@@ -39,7 +39,7 @@ Auxiliary functions are stored in the file `movit-functions.R`. A description of
 * Details: this function reads a preprocessed file, `Data/atnPacificOnlySpecCounts.csv`, and returns the column `species`.
 * Called by: `server.R` during the initialization of the species drop-down if ATN was selected.
 
-### 'getATNandOBISnames()'
+### `getATNandOBISnames()`
 * Purpose: retrieves a list of ATN and OBIS species names and scientific names for the user to select.
 * Arguments: none.
 * Returns: a vector of all common names in the ATN and OBIS datasets.
