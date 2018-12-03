@@ -169,3 +169,4 @@ The following packages are required to run MOViT.
 * https://www.rdocumentation.org/packages/raster/versions/2.8-4[raster]
 * https://www.rdocumentation.org/packages/maptools/versions/0.9-4[maptools]
 * https://www.rdocumentation.org/packages/rsconnect/versions/0.8.11[rsconnect]
+* https://www.rdocumentation.org/packages/rsconnect/versions/0.8.11[dplyr]
