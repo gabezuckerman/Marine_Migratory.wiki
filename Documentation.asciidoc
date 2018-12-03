@@ -15,8 +15,8 @@ Scripts:
 Folders:
 
 * `Data/` contains preprocessed data files used for use in the R code.
-* `rsconnect/` contains ???
-* `www/` contains (the logo? images?)
+* `rsconnect/` contains information about the current deployment of the web application hosted by RStudio.
+* `www/` contains all of the images needed for the app including the logo and photo on the `Information` tab
 
 ## R Shiny and Leaflet
 
