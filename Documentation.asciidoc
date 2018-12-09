@@ -20,7 +20,7 @@ Folders:
 
 ## R Shiny and Leaflet
 
-The MOViT application was constructed using the https://shiny.rstudio.com/[R Shiny] development tool. Shiny allows for the creation of flexible and interactive graphics and plots via a user interface. Following R Shiny style, our user interface is produced by the script `ui.R` and run by the script `server.R`.
+The MOViT application was constructed using the https://shiny.rstudio.com/[R Shiny] development tool. Shiny allows for the creation of flexible and interactive graphics and plots via a user interface. Following R Shiny style, our user interface is produced by the script `ui.R` and run by the script `server.R`.  The css style script was adapted from Superzip, from the RStudio shiny-examples repository.
 
 ## Functions
 Auxiliary functions are stored in the file `movit-functions.R`. A description of each function follows.
