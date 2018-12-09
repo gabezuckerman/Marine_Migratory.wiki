@@ -10,7 +10,7 @@ Scripts:
 * `ui.R` is a R Shiny-style script housing the user interface (display) specifications.
 * `server.R` is a R Shiny-style script containing the UI's functionality.
 * `movit-functions.R` contains subfunctions developed for MOViT.
-* `styles.css` is a `.css` file used for specifying the look of webpages.  This was adapted from Superzip in the RStudio shiny-examples repository.
+* `styles.css` is a `.css` file used for specifying the look of webpages.  This was adapted from `Superzip` in the RStudio `shiny-examples` repository.
 
 Folders:
 
