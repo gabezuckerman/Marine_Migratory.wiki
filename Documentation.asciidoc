@@ -148,6 +148,13 @@ Auxiliary functions are stored in the file `movit-functions.R`. A description of
 * Called by: `pacificProcessing`.
 
 ## Input data
+The open source data that informs MOViT is derived primarily from two sources. We retrieved occurrence data from the Ocean Biogeographic Information System (OBIS), an international data clearinghouse developed to inform the 2010 Census of Marine life. We retrieved tracking data from the Animal Telemetry Network (ATN), a project run by the US’ National Oceanic and Atmospheric Administration.
+
+MOViT accesses OBIS data via the organization’s API-linked R package, robis (R Core Team, 2018, Provoost and Bosch, 2018). These presence only occurrence data are time-stamped and geotagged records of animal sightings. Because OBIS aggregates data from more than 50 data-collecting institutions, the methodologies by which these data were collected are highly variable. The data are useful for establishing broad ranges of many marine species. 
+  	
+The ATN dataset was downloaded in its entirety. Included in the MOViT release is a subset of data specific to the Pacific Ocean. The Pacific subset used in the MOViT include tracking data for multiple individuals of over 40 different species. This tracking data allows for more complex analyses such as brownian bridge movement models and kernel density estimation to be conducted.
+  	
+MOViT can also include and visualize data provided by the user. The analyses in this report serve as models and supplements to more thorough studies that can be conducted with rigorously obtained proprietary data. Instructions for formatting and including user-defined data can be found in the User Guide.
 
 ## Packages used
 The following packages are required to run MOViT.
