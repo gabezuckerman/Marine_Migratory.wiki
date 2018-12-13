@@ -101,7 +101,7 @@ Auxiliary functions are stored in the file `movit-functions.R`. A description of
 ** `conf` is equal to 100 - quantile of outliers to be excluded from the minimum convex polygon. Specify as an integer, not a decimal: 95% is `95`, not `0.95`.
 * Returns: a leaflet object with minimum convex polygon around animal observations.
 * Details: individual serial numbers are extracted, and the `numInds` individuals with the most data are identified. For each of these individuals, data are separated by UTM zone. Using the `rgdal` and `abehabitatHR` packages, minimum convex polygons are produced for each UTMs. These polygons are reformatted and passed to a leaflet output, which is returned.
-* Called by: `server.R` when the "Map it!" button is pressed and the "Kernel density" map type was selected.
+* Called by: `server.R` when the "Map it!" button is pressed and the "home range" map type was selected.
 
 ### `pacificProcessing(mytable)`
 * Purpose: Conducts processing on generic data to trim to the Pacific.
