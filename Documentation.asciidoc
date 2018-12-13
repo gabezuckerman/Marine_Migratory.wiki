@@ -94,12 +94,12 @@ Auxiliary functions are stored in the file `movit-functions.R`. A description of
 * Called by: `server.R` when the "Map it!" button is pressed and the "Trajectories" map type was selected.
 
 ### `plot.mcp(atn, numInds, conf)`
-* Purpose: Creates a map showing confidence intervals for animal tracking data.
+* Purpose: Creates a minimum convex polygon around animal observations.
 * Arguments: 
 ** `atn` contains the input telemetry data
 ** `numInds` specifies how many individuals will be plotted (max 12)
-** `conf` is the confidence interval provided for the kernel density plot. Specify as an integer, not a decimal: 95% is `95`, not `0.95`.
-* Returns: a leaflet object with polygons indicating the 95% confidence interval of areas the animal may have occupied.
+** `conf` is equal to 100 - quantile of outliers to be excluded from the minimum convex polygon. Specify as an integer, not a decimal: 95% is `95`, not `0.95`.
+* Returns: a leaflet object with minimum convex polygon around animal observations.
 * Details: individual serial numbers are extracted, and the `numInds` individuals with the most data are identified. For each of these individuals, data are separated by UTM zone. Using the `rgdal` and `abehabitatHR` packages, minimum convex polygons are produced for each UTMs. These polygons are reformatted and passed to a leaflet output, which is returned.
 * Called by: `server.R` when the "Map it!" button is pressed and the "Kernel density" map type was selected.
 
