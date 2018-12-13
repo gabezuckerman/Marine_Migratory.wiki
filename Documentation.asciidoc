@@ -33,7 +33,7 @@ Auxiliary functions are stored in the file `movit-functions.R`. A description of
 * Called by: `server.R` during the initialization of the species drop-down if OBIS was selected.
 
 ### `getATNnames()`
-* Purpose: retrieves a list of ATN species names and scientific names for the user to select.
+* Purpose: retrieves a list of ATN common names and scientific names for the user to select.
 * Arguments: none.
 * Returns: a vector of all common names in both the ATN dataset.
 * Details: this function reads a preprocessed file, `Data/atnPacificOnlySpecCounts.csv`, and returns the column `species`.
