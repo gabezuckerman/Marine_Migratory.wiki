@@ -32,9 +32,6 @@ MOViT provides a few different types of produced maps depending on the type of d
 
 At present, user-specified data are treated as occurrence data. A later version of the program will allow for the visualization of user-specified tracking data.
 
-=== Trajectories vs. kernel density estimation
-@Erin will write this section please
-
 == Tips for improving performance
 * We recommend not plotting more than three species at a time. There is no strict limit but as data grow larger the danger of a crash increases.
 * In terms of plotting efficiency: heat maps > point maps > trajectories > kernel density.
